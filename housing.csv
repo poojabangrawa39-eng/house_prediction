@@ -1,0 +1,51 @@
+property_type,property,location_area,location,total_price,price_sqft,area(sq-ft),bhk,bath,area_type,covered_parking,open_parking,pooja_room,servant_room,study_room,extra_rooms,furnished_status,property_status,marble_floor,property_link,property_description
+Flat,2BHK Modern Flat,Jagatpura,Jaipur,5400000,4800,1125,2,2,Super Built-up,1,0,No,No,No,None,Semi-Furnished,Ready to Move,No,https://example.com/p1,Modern flat near main road.
+Flat,3BHK Premium Flat,Mansarovar,Jaipur,8200000,5100,1600,3,3,Super Built-up,1,1,Yes,No,Yes,None,Fully Furnished,Ready to Move,Yes,https://example.com/p2,Spacious flat with marble flooring.
+Flat,1BHK Studio Apartment,Kalwar Road,Jaipur,2400000,3900,610,1,1,Carpet Area,1,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p3,Affordable studio flat.
+Flat,4BHK Penthouse,Vaishali Nagar,Jaipur,19000000,6200,3050,4,4,Super Built-up,2,1,Yes,No,Yes,Study,Fully Furnished,Ready to Move,Yes,https://example.com/p4,Penthouse with terrace.
+Flat,3BHK Luxury Apartment,Malviya Nagar,Jaipur,11500000,5900,1950,3,3,Super Built-up,2,1,Yes,Yes,No,None,Fully Furnished,Ready to Move,Yes,https://example.com/p5,Luxury apartment with amenities.
+Flat,2BHK Flat,Ajmer Road,Jaipur,4700000,4500,1040,2,2,Super Built-up,1,1,No,No,No,None,Semi-Furnished,Under Construction,No,https://example.com/p6,Upcoming project near highway.
+Flat,1BHK Compact Flat,Pratap Nagar,Jaipur,2100000,3800,550,1,1,Carpet Area,1,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p7,Budget friendly flat.
+Flat,3BHK Corner Flat,Tonk Road,Jaipur,7800000,5000,1560,3,3,Super Built-up,1,1,No,No,Yes,None,Semi-Furnished,Ready to Move,No,https://example.com/p8,Corner flat with ventilation.
+Flat,4BHK Apartment,C-Scheme,Jaipur,22500000,7600,2950,4,4,Super Built-up,2,2,Yes,Yes,Yes,Store Room,Fully Furnished,Ready to Move,Yes,https://example.com/p9,High-end flat in prime locality.
+Flat,2BHK Flat,Vidhyadhar Nagar,Jaipur,5200000,4600,1130,2,2,Super Built-up,1,0,No,No,No,None,Semi-Furnished,Ready to Move,No,https://example.com/p10,Flat with green view.
+Villa,3BHK Duplex Villa,Jagatpura,Jaipur,9200000,4700,1950,3,3,Built-up,1,1,No,Yes,No,None,Semi-Furnished,Ready to Move,No,https://example.com/p11,Duplex villa near market.
+Villa,4BHK Luxury Villa,Vaishali Nagar,Jaipur,16500000,5100,3200,4,5,Built-up,2,1,Yes,Yes,No,Servant Room,Fully Furnished,Ready to Move,Yes,https://example.com/p12,Luxury villa with garden.
+Villa,5BHK Ultra Luxury Villa,C-Scheme,Jaipur,36500000,8200,4150,5,6,Built-up,2,2,Yes,Yes,Yes,Home Theatre,Fully Furnished,Ready to Move,Yes,https://example.com/p13,Premium villa with pool.
+Villa,3BHK Independent Villa,Ajmer Road,Jaipur,7800000,4300,1820,3,3,Built-up,1,1,No,No,No,None,Semi-Furnished,Under Construction,No,https://example.com/p14,Villa under development.
+Villa,4BHK Premium Villa,Malviya Nagar,Jaipur,21000000,6200,3400,4,4,Built-up,2,2,Yes,Yes,No,None,Fully Furnished,Ready to Move,Yes,https://example.com/p15,Villa in gated society.
+Villa,3BHK Villa,Pratap Nagar,Jaipur,8300000,4500,1840,3,3,Built-up,1,0,No,No,No,None,Semi-Furnished,Ready to Move,No,https://example.com/p16,Independent villa.
+Villa,6BHK Mansion,JLN Marg,Jaipur,52000000,9000,5800,6,7,Built-up,3,2,Yes,Yes,Yes,Home Theatre,Fully Furnished,Ready to Move,Yes,https://example.com/p17,Mansion with luxurious interiors.
+Villa,4BHK Classic Villa,Jagatpura,Jaipur,14500000,4900,2950,4,4,Built-up,2,1,No,Yes,Yes,Study Room,Semi-Furnished,Ready to Move,No,https://example.com/p18,Spacious classic villa.
+Villa,3BHK Cozy Villa,Tonk Road,Jaipur,7500000,4200,1780,3,3,Built-up,1,1,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p19,Cozy villa with parking.
+Villa,4BHK Corner Villa,Vidhyadhar Nagar,Jaipur,18000000,5400,3400,4,5,Built-up,2,1,Yes,No,Yes,None,Fully Furnished,Ready to Move,Yes,https://example.com/p20,Corner villa with greenery.
+Plot,Residential Plot,Jagatpura,Jaipur,4500000,3000,1500,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p21,Plot near school.
+Plot,Commercial Plot,Tonk Road,Jaipur,11000000,4600,2400,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p22,Prime commercial plot.
+Plot,Corner Residential Plot,Vaishali Nagar,Jaipur,13500000,5200,2600,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p23,Corner plot in gated society.
+Plot,Residential Plot,Malviya Nagar,Jaipur,15500000,6000,2600,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p24,Premium residential plot.
+Plot,Small Residential Plot,Pratap Nagar,Jaipur,3200000,2800,1150,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Under Construction,No,https://example.com/p25,Affordable plot.
+Plot,Industrial Plot,Ajmer Road,Jaipur,22000000,4800,4600,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p26,Industrial land.
+Plot,Residential Plot,Mansarovar,Jaipur,12500000,5100,2450,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p27,Plot in prime locality.
+Plot,Commercial Corner Plot,C-Scheme,Jaipur,34000000,8400,4100,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p28,High-value commercial plot.
+Flat,2BHK Ready Flat,Jagatpura,Jaipur,5100000,4500,1130,2,2,Super Built-up,1,1,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p29,Newly built flat.
+Flat,3BHK Luxury Apartment,JLN Marg,Jaipur,16500000,6300,2620,3,3,Super Built-up,2,1,Yes,Yes,Yes,Study,Fully Furnished,Ready to Move,Yes,https://example.com/p30,Luxury premium flat.
+Flat,2BHK Compact Flat,Ajmer Road,Jaipur,4450000,4200,1050,2,2,Super Built-up,1,0,No,No,No,None,Semi-Furnished,Ready to Move,No,https://example.com/p31,Compact & affordable.
+Flat,1BHK Apartment,Tonk Road,Jaipur,2900000,3800,760,1,1,Carpet Area,1,0,No,No,No,None,Unfurnished,Under Construction,No,https://example.com/p32,Affordable 1BHK.
+Flat,4BHK Sky Villa,Vaishali Nagar,Jaipur,24500000,6900,3550,4,5,Super Built-up,2,2,Yes,Yes,Yes,Private Terrace,Fully Furnished,Ready to Move,Yes,https://example.com/p33,Sky villa with terrace.
+Flat,3BHK Large Flat,C-Scheme,Jaipur,18500000,6500,2850,3,3,Super Built-up,2,1,No,Yes,Yes,Store Room,Fully Furnished,Ready to Move,Yes,https://example.com/p34,Large spacious flat.
+Flat,2BHK Semi-Furnished Flat,Mansarovar,Jaipur,5900000,4900,1200,2,2,Super Built-up,1,1,No,No,No,None,Semi-Furnished,Ready to Move,No,https://example.com/p35,Flat near metro.
+Flat,1BHK Studio,Mansarovar,Jaipur,2500000,3700,620,1,1,Carpet Area,1,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p36,Studio apartment.
+Flat,3BHK Park-Facing Flat,Malviya Nagar,Jaipur,9900000,5400,1830,3,3,Super Built-up,1,1,No,No,Yes,None,Semi-Furnished,Ready to Move,No,https://example.com/p37,Park-facing flat.
+Villa,3BHK Duplex,Mansarovar,Jaipur,9400000,4700,1980,3,3,Built-up,1,1,No,No,No,None,Semi-Furnished,Ready to Move,No,https://example.com/p38,Duplex in good locality.
+Villa,4BHK Premium Home,Jagatpura,Jaipur,15500000,5200,3100,4,4,Built-up,2,2,Yes,No,Yes,Store Room,Fully Furnished,Ready to Move,Yes,https://example.com/p39,Premium furnished villa.
+Villa,5BHK Ultra Villa,JLN Marg,Jaipur,38000000,8600,4200,5,6,Built-up,2,2,Yes,Yes,Yes,Gym,Fully Furnished,Ready to Move,Yes,https://example.com/p40,Ultra luxury villa.
+Villa,3BHK Independent House,Ajmer Road,Jaipur,7600000,4300,1760,3,3,Built-up,1,1,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p41,Independent house.
+Villa,4BHK Stylish Villa,Tonk Road,Jaipur,17500000,5600,3120,4,4,Built-up,2,1,Yes,No,Yes,None,Semi-Furnished,Ready to Move,Yes,https://example.com/p42,Stylish villa.
+Villa,6BHK Mansion,Vaishali Nagar,Jaipur,48000000,9000,5200,6,7,Built-up,3,2,Yes,Yes,Yes,Home Theatre,Fully Furnished,Ready to Move,Yes,https://example.com/p43,Mansion with luxury interiors.
+Plot,Residential Plot,Jagatpura,Jaipur,5200000,3100,1680,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p44,Residential plot.
+Plot,Commercial Land,Mansarovar,Jaipur,24000000,5200,4600,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p45,High-demand commercial land.
+Plot,Corner Plot,Tonk Road,Jaipur,16500000,5000,3300,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p46,Corner plot.
+Plot,Residential Land,Ajmer Road,Jaipur,6800000,3200,2100,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p47,Affordable residential plot.
+Plot,Industrial Land,Sitapura,Jaipur,29000000,4800,6000,0,0,Plot Area,0,0,No,No,No,None,Unfurnished,Ready to Move,No,https://example.com/p48,Industrial land in Sitapura.
+Flat,2BHK City Flat,Jagatpura,Jaipur,4990000,4600,1080,2,2,Super Built-up,1,1,No,No,No,None,Semi-Furnished,Ready to Move,No,https://example.com/p49,City center flat.
+Flat,3BHK Ready Flat,Mansarovar,Jaipur,8800000,5000,1760,3,3,Super Built-up,1,1,No,Yes,Yes,None,Semi-Furnished,Ready to Move,No,https://example.com/p50,Ready to move.

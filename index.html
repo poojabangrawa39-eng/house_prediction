@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Property Price Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container fadeIn">
+
+    <h1 class="title">🏡 Property Price Predictor</h1>
+
+    <form method="POST" class="form-box">
+
+        <label>Property Type</label>
+        <select name="property_type" id="property_type" required onchange="showFields()">
+            {% for p in property_types %}
+                <option value="{{ p }}"
+                    {% if request.form.get('property_type') == p %}selected{% endif %}>
+                    {{ p }}
+                </option>
+            {% endfor %}
+        </select>
+
+        <label>Location Area</label>
+        <select name="location_area" required>
+            {% for l in locations %}
+                <option value="{{ l }}"
+                    {% if request.form.get('location_area') == l %}selected{% endif %}>
+                    {{ l }}
+                </option>
+            {% endfor %}
+        </select>
+
+        <label>Area (sq-ft)</label>
+        <input 
+            type="number"
+            name="area"
+            required
+            value="{{ request.form.get('area', '') }}"
+        >
+
+        <div id="flatVillaFields">
+
+            <label>BHK</label>
+            <select name="bhk">
+                {% for i in range(1,7) %}
+                    <option value="{{ i }}"
+                        {% if request.form.get('bhk') == i|string %}selected{% endif %}>
+                        {{ i }}
+                    </option>
+                {% endfor %}
+            </select>
+
+            <label>Bathrooms</label>
+            <select name="bath">
+                {% for i in range(1,7) %}
+                    <option value="{{ i }}"
+                        {% if request.form.get('bath') == i|string %}selected{% endif %}>
+                        {{ i }}
+                    </option>
+                {% endfor %}
+            </select>
+
+            <label>Furnished Status</label>
+            <select name="furnished_status">
+                {% for f in furnished_list %}
+                    <option value="{{ f }}"
+                        {% if request.form.get('furnished_status') == f %}selected{% endif %}>
+                        {{ f }}
+                    </option>
+                {% endfor %}
+            </select>
+
+        </div>
+
+        <button type="submit" class="btn">Predict Price</button>
+    </form>
+
+    {% if prediction %}
+    <div class="result fadeInUp">
+        <h2>Estimated Price: ₹ {{ prediction }}</h2>
+        <p><strong>Property:</strong> {{ pname }}</p>
+        <p><strong>Description:</strong> {{ desc }}</p>
+    </div>
+    {% endif %}
+
+</div>
+
+<script>
+function showFields() {
+    let propertyType = document.getElementById("property_type").value;
+    let flatVillaFields = document.getElementById("flatVillaFields");
+
+    if (propertyType === "Plot") {
+        flatVillaFields.style.display = "none";
+    } else {
+        flatVillaFields.style.display = "block";
+    }
+}
+
+window.onload = showFields;
+</script>
+
+</body>
+</html>
